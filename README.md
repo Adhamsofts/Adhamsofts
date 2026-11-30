@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Adham
 
-<!--
-**Adhamsofts/Adhamsofts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineering student from Egypt. I build assistive technology and security tools.
 
-Here are some ideas to get you started:
+## Projects
+- **AI Disability Helmet**: an AI helmet that assists people with disabilities. 1st place in two competitions in 2026.
+- [**passive-web-audit**](https://github.com/Adhamsofts/passive-web-audit): a strictly passive web security posture checker (headers, TLS, cookies, disclosure). Python, no dependencies.
+- [**binary-triage**](https://github.com/Adhamsofts/binary-triage): static triage of ELF and PE binaries: entropy, imports by risk, strings, packers. Never executes the file.
+- [**arabic-textkit**](https://github.com/Adhamsofts/arabic-textkit): Arabic text preprocessing in Python: normalization, numerals, tokenization, Arabizi to Arabic.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python, Go, OpenCV, embedded systems, security research
+
+## Earlier work
+Two Go chat systems (concurrency and RPC), archived.
